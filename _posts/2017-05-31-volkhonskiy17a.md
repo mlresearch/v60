@@ -22,6 +22,7 @@ lastpage: 153
 page: 132-153
 order: 132
 cycles: false
+bibtex_author: Volkhonskiy, Denis and Burnaev, Evgeny and Nouretdinov, Ilia and Gammerman, Alexander and Vovk, Vladimir
 author:
 - given: Denis
   family: Volkhonskiy

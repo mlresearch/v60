@@ -20,6 +20,7 @@ lastpage: 192
 page: 185-192
 order: 185
 cycles: false
+bibtex_author: Nouretdinov, Ilia
 author:
 - given: Ilia
   family: Nouretdinov
